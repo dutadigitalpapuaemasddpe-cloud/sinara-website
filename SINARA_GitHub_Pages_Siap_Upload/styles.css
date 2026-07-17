@@ -1,0 +1,22 @@
+
+:root{--bg:#07060b;--text:#f8f4ff;--muted:#bdb3c8;--purple:#9b4dff;--gold:#f3c56b;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 70% 10%,#27103d 0,#09070e 34%,#050408 72%);color:var(--text);font-family:Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:20px 7vw;background:rgba(5,4,8,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.brand{letter-spacing:.42em;font-weight:800;color:var(--gold)}nav{display:flex;gap:24px;color:var(--muted)}
+.hero{min-height:86vh;display:grid;place-items:center;padding:72px 7vw;position:relative;overflow:hidden}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(134,45,255,.22);filter:blur(90px)}
+.hero-card{position:relative;width:min(920px,100%);text-align:center;padding:54px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(180deg,rgba(24,14,35,.78),rgba(8,6,12,.84));box-shadow:0 30px 100px rgba(0,0,0,.48)}
+.logo{width:min(390px,76%);max-height:390px;object-fit:contain;border-radius:24px;margin-bottom:22px}
+.eyebrow{font-size:.77rem;letter-spacing:.28em;color:#c98cff;font-weight:800}
+h1{font-size:clamp(2.6rem,7vw,5.8rem);line-height:.98;margin:20px auto;max-width:900px}
+h2{font-size:clamp(2rem,4vw,3.5rem);margin:12px 0 18px}.lead,.section p{color:var(--muted);font-size:1.08rem;line-height:1.85}
+.actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:30px 0}.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:750}
+.primary{background:linear-gradient(135deg,var(--purple),#5b19ba);box-shadow:0 12px 35px rgba(133,55,255,.32)}
+.secondary{border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.status{display:block;color:#cabfce;font-size:.9rem}.section{padding:88px 8vw;max-width:1180px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+article{padding:28px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.035)}
+article h3{color:var(--gold);margin-top:0}.contact{text-align:center;padding-bottom:110px}
+footer{display:flex;justify-content:space-between;padding:24px 7vw;border-top:1px solid var(--line);color:#8e8498}
+@media(max-width:700px){nav{display:none}.hero-card{padding:30px 20px}.grid{grid-template-columns:1fr}footer{flex-direction:column;gap:8px}}
